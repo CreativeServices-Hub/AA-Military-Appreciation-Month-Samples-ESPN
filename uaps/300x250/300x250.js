@@ -3,8 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"300x250_atlas_P_1", frames: [[0,337,2994,83],[2996,0,99,792],[1225,288,663,43],[0,0,1223,335],[1225,0,410,274],[1637,0,332,286]]},
-		{name:"300x250_atlas_NP_1", frames: [[0,0,845,276]]}
+		{name:"300x250_atlas_1", frames: [[0,0,600,500],[0,502,600,500],[0,1004,600,500],[0,1506,600,500],[602,0,600,500],[602,502,600,500],[602,1004,600,500]]}
 ];
 
 
@@ -28,56 +27,56 @@ lib.ssMetadata = [
 
 
 
-(lib._1280x418DD = function() {
-	this.initialize(ss["300x250_atlas_NP_1"]);
+(lib.AAMilitary_0000s_0000_chevy_text_isolated_transparent = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap14 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Bitmap2 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
+(lib.AAMilitary_0000s_0000s_0000_LEARNMORE = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap3 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
+(lib.AAMilitary_0000s_0000s_0001_Rectangle1 = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap4 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
+(lib.AAMilitary_0000s_0003_logo = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.box = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
+(lib.AAMilitary_0000s_0004_chevroletbowtie120 = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.lid = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
+(lib.AAMilitary_0000s_0005_MILITARYAPPRECIATIONMONTH = function() {
+	this.initialize(ss["300x250_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Symbol6 = function(mode,startPosition,loop,reversed) {
+(lib.Square = function() {
+	this.initialize(ss["300x250_atlas_1"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Symbol3 = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -88,39 +87,19 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_11
-	this.instance = new lib.lid();
-	this.instance.setTransform(-977.8,584.95,2.6408,2.6408,-14.9988);
+	// Layer_1
+	this.instance = new lib.AAMilitary_0000s_0000s_0000_LEARNMORE();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this.instance_1 = new lib.AAMilitary_0000s_0000s_0001_Rectangle1();
+	this.instance_1.setTransform(0,0,0.5,0.5);
 
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-977.8,358.1,1042.3,956.4);
-
-
-(lib.Symbol5 = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// Layer_9
-	this.instance = new lib.box();
-	this.instance.setTransform(-913,46,2.5731,2.5732);
-
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-913,46,1055,705.1);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol2 = function(mode,startPosition,loop,reversed) {
@@ -134,19 +113,16 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_3
-	this.instance = new lib.Bitmap14();
-	this.instance.setTransform(-283,-85,0.3799,0.3799);
+	// Layer_1
+	this.instance = new lib.AAMilitary_0000s_0000_chevy_text_isolated_transparent();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.Bitmap4();
-	this.instance_1.setTransform(-409,-123,1.0437,0.3156);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-409,-123,1276.4,105.8);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -161,21 +137,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.Bitmap3();
-	this.instance.setTransform(-372,739,1.1528,1.1535);
+	this.instance = new lib.AAMilitary_0000s_0005_MILITARYAPPRECIATIONMONTH();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.Bitmap2();
-	this.instance_1.setTransform(-680,-190,1,1.2745);
-
-	this.instance_2 = new lib._1280x418DD();
-	this.instance_2.setTransform(-1561,-184,3.7883,3.7884);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-1561,-190,3201.1,1051.6);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 // stage content:
@@ -190,47 +160,136 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Symbol_6
-	this.instance = new lib.Symbol6("synched",0);
-	this.instance.setTransform(154.65,353.15,0.25,0.25,14.9974,0,0,-437.5,843.7);
-	this.instance._off = true;
+	// Layer_6
+	this.instance = new lib.AAMilitary_0000s_0004_chevroletbowtie120();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(30).to({_off:false},0).wait(1).to({regX:-456.6,regY:836.3,rotation:14.9976,x:150.55,y:328.65},0).wait(1).to({rotation:14.9977,x:150.6,y:308.35},0).wait(1).to({rotation:14.9979,x:150.7,y:289.15},0).wait(1).to({rotation:14.998,x:150.75,y:271.05},0).wait(1).to({rotation:14.9981,x:150.8,y:254},0).wait(1).to({rotation:14.9982,x:150.85,y:238.15},0).wait(1).to({rotation:14.9983,x:150.9,y:223.35},0).wait(1).to({rotation:14.9984,x:150.95,y:209.6},0).wait(1).to({rotation:14.9985,x:151,y:197},0).wait(1).to({rotation:14.9986,x:151.05,y:185.45},0).wait(1).to({rotation:14.9987,x:151.1,y:175.05},0).wait(1).to({x:151.15,y:165.75},0).wait(1).to({rotation:14.9988,y:157.5},0).wait(1).to({rotation:14.9989,x:151.2,y:150.4},0).wait(1).to({y:144.35},0).wait(1).to({y:139.4},0).wait(1).to({rotation:14.999,x:151.25,y:135.55},0).wait(1).to({y:132.8},0).wait(1).to({y:131.15},0).wait(1).to({regX:-437.7,regY:843.5,x:155.4,y:133.65},0).wait(11).to({startPosition:0},0).to({regX:-437.8,regY:843.2,rotation:23.96,x:474.8,y:118.5},13,cjs.Ease.backIn).wait(166));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Symbol_5
-	this.instance_1 = new lib.Symbol5("synched",0);
-	this.instance_1.setTransform(157.5,126.35,0.2442,0.2442,0,0,0,-337.2,366.9);
+	// Layer_8 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	var mask_graphics_89 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_90 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_91 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_92 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_93 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_94 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_95 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_96 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_97 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_98 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_99 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_100 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_101 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_102 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+	var mask_graphics_103 = new cjs.Graphics().p("AzNEYIAAovMAmbAAAIAAIvg");
+
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:null,x:0,y:0}).wait(89).to({graphics:mask_graphics_89,x:77.0747,y:170.0501}).wait(1).to({graphics:mask_graphics_90,x:96.2123,y:171.6444}).wait(1).to({graphics:mask_graphics_91,x:112.6202,y:173.0124}).wait(1).to({graphics:mask_graphics_92,x:126.5094,y:174.1698}).wait(1).to({graphics:mask_graphics_93,x:138.0893,y:175.1346}).wait(1).to({graphics:mask_graphics_94,x:147.5708,y:175.9248}).wait(1).to({graphics:mask_graphics_95,x:155.1623,y:176.5575}).wait(1).to({graphics:mask_graphics_96,x:161.0753,y:177.0498}).wait(1).to({graphics:mask_graphics_97,x:165.5181,y:177.4206}).wait(1).to({graphics:mask_graphics_98,x:168.7019,y:177.6857}).wait(1).to({graphics:mask_graphics_99,x:170.8358,y:177.8634}).wait(1).to({graphics:mask_graphics_100,x:172.1304,y:177.9714}).wait(1).to({graphics:mask_graphics_101,x:172.7951,y:178.0268}).wait(1).to({graphics:mask_graphics_102,x:173.0399,y:178.047}).wait(1).to({graphics:mask_graphics_103,x:173.075,y:178.0497}).wait(137));
+
+	// Layer_5
+	this.instance_1 = new lib.Symbol3("synched",0);
+	this.instance_1.setTransform(716,209,1,1,0,0,0,640,209);
 	this.instance_1._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(61).to({_off:false},0).to({regX:-337.4,regY:367.4,scaleX:0.2542,scaleY:0.2543,x:161.6,y:124.5},13,cjs.Ease.get(1)).wait(166));
+	var maskedShapeInstanceList = [this.instance_1];
 
-	// Symbol_2
-	this.instance_2 = new lib.Symbol2("synched",0);
-	this.instance_2.setTransform(-233.2,35.4,0.25,0.25);
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).to({x:80},24,cjs.Ease.circOut).wait(216));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(89).to({_off:false},0).to({x:640},14,cjs.Ease.cubicOut).wait(137));
 
-	// Symbol_1
-	this.instance_3 = new lib.Symbol1("synched",0);
-	this.instance_3.setTransform(150,45,0.25,0.25);
+	// Layer_4
+	this.instance_2 = new lib.AAMilitary_0000s_0003_logo();
+	this.instance_2.setTransform(0,0,0.5,0.5);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(240));
+
+	// Layer_3
+	this.instance_3 = new lib.Symbol2("synched",0);
+	this.instance_3.setTransform(640,229,1,1,0,0,0,640,209);
+	this.instance_3.alpha = 0;
+	this.instance_3._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(52).to({_off:false},0).to({y:209,alpha:1},19,cjs.Ease.cubicOut).wait(169));
+
+	// Layer_7 (mask)
+	var mask_1 = new cjs.Shape();
+	mask_1._off = true;
+	var mask_1_graphics_0 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_1 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_2 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_3 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_4 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_5 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_6 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_7 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_8 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_9 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_10 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_11 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_12 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_17 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_18 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_19 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_20 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_21 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_22 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_23 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_24 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_25 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_26 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_27 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_28 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_29 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_33 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_34 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_35 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_36 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_37 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_38 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_39 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_40 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_41 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_42 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_43 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+	var mask_1_graphics_44 = new cjs.Graphics().p("A7zOsIAA9XMA3nAAAIAAdXg");
+
+	this.timeline.addTween(cjs.Tween.get(mask_1).to({graphics:mask_1_graphics_0,x:176.0747,y:-1.9751}).wait(1).to({graphics:mask_1_graphics_1,x:174.6851,y:5.8365}).wait(1).to({graphics:mask_1_graphics_2,x:173.5259,y:12.3489}).wait(1).to({graphics:mask_1_graphics_3,x:172.5773,y:17.6814}).wait(1).to({graphics:mask_1_graphics_4,x:171.8177,y:21.951}).wait(1).to({graphics:mask_1_graphics_5,x:171.2259,y:25.2761}).wait(1).to({graphics:mask_1_graphics_6,x:170.7809,y:27.7749}).wait(1).to({graphics:mask_1_graphics_7,x:170.4623,y:29.5655}).wait(1).to({graphics:mask_1_graphics_8,x:170.2489,y:30.7656}).wait(1).to({graphics:mask_1_graphics_9,x:170.1194,y:31.4937}).wait(1).to({graphics:mask_1_graphics_10,x:170.0527,y:31.8677}).wait(1).to({graphics:mask_1_graphics_11,x:170.0285,y:32.0054}).wait(1).to({graphics:mask_1_graphics_12,x:170.0249,y:32.0251}).wait(5).to({graphics:mask_1_graphics_17,x:178.0249,y:31.9752}).wait(1).to({graphics:mask_1_graphics_18,x:174.3606,y:36.5814}).wait(1).to({graphics:mask_1_graphics_19,x:171.3056,y:40.4222}).wait(1).to({graphics:mask_1_graphics_20,x:168.8036,y:43.5663}).wait(1).to({graphics:mask_1_graphics_21,x:166.8011,y:46.0845}).wait(1).to({graphics:mask_1_graphics_22,x:165.2413,y:48.0452}).wait(1).to({graphics:mask_1_graphics_23,x:164.0686,y:49.5189}).wait(1).to({graphics:mask_1_graphics_24,x:163.229,y:50.5746}).wait(1).to({graphics:mask_1_graphics_25,x:162.6656,y:51.2825}).wait(1).to({graphics:mask_1_graphics_26,x:162.3244,y:51.7118}).wait(1).to({graphics:mask_1_graphics_27,x:162.149,y:51.9323}).wait(1).to({graphics:mask_1_graphics_28,x:162.0841,y:52.0132}).wait(1).to({graphics:mask_1_graphics_29,x:162.0751,y:52.025}).wait(4).to({graphics:mask_1_graphics_33,x:178.0249,y:51.975}).wait(1).to({graphics:mask_1_graphics_34,x:173.5484,y:64.4341}).wait(1).to({graphics:mask_1_graphics_35,x:169.8836,y:74.6348}).wait(1).to({graphics:mask_1_graphics_36,x:166.9491,y:82.8027}).wait(1).to({graphics:mask_1_graphics_37,x:164.6636,y:89.1644}).wait(1).to({graphics:mask_1_graphics_38,x:162.9464,y:93.9447}).wait(1).to({graphics:mask_1_graphics_39,x:161.7152,y:97.3701}).wait(1).to({graphics:mask_1_graphics_40,x:160.8908,y:99.666}).wait(1).to({graphics:mask_1_graphics_41,x:160.3904,y:101.0587}).wait(1).to({graphics:mask_1_graphics_42,x:160.1329,y:101.7738}).wait(1).to({graphics:mask_1_graphics_43,x:160.0385,y:102.0375}).wait(1).to({graphics:mask_1_graphics_44,x:160.0249,y:102.0748}).wait(196));
+
+	// Layer_2
+	this.instance_4 = new lib.Symbol1("synched",0);
+	this.instance_4.setTransform(640,209,1,1,0,0,0,640,209);
+
+	var maskedShapeInstanceList = [this.instance_4];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask_1;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(240));
+
+	// Layer_1
+	this.instance_5 = new lib.Square();
+	this.instance_5.setTransform(0,0,0.5,0.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(-185.4,122.5,779.6,322);
+p.nominalBounds = new cjs.Rectangle(150,125,150,145);
 // library properties:
 lib.properties = {
-	id: '12F0CBE7016F4FBAA1D11564ED923E04',
+	id: '1B0701D16E1646DC85C89E8C33CF8C2F',
 	width: 300,
 	height: 250,
 	fps: 30,
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/300x250_atlas_P_1.png", id:"300x250_atlas_P_1"},
-		{src:"images/300x250_atlas_NP_1.jpg", id:"300x250_atlas_NP_1"}
+		{src:"images/300x250_atlas_1.png", id:"300x250_atlas_1"}
 	],
 	preloads: []
 };
@@ -268,7 +327,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['12F0CBE7016F4FBAA1D11564ED923E04'] = {
+an.compositions['1B0701D16E1646DC85C89E8C33CF8C2F'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
